@@ -1,8 +1,9 @@
-# PhoneInfoga Cloud - International Phone Number OSINT
+# PhoneInfoga - Phone Number OSINT & Lookup | International, Bulk
 
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/phoneinfoga-phone-osint) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=PhoneInfoga%20Cloud&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fphoneinfoga-phone-osint) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
-This repo is the public home of the [PhoneInfoga Cloud - International Phone Number OSINT | Bulk](https://apify.com/anshumanatrey/phoneinfoga-phone-osint) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+This repo is the public home of the [PhoneInfoga - Phone Number OSINT & Lookup | International, Bulk](https://apify.com/anshumanatrey/phoneinfoga-phone-osint) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/phoneinfoga-phone-osint` (asks for your Apify API token).
 
 Cloud-hosted PhoneInfoga for international phone number OSINT - validation, country detection, and OSINT footprint URLs.
 

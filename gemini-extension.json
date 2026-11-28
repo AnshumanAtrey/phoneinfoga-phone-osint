@@ -1,0 +1,21 @@
+{
+  "name": "phoneinfoga-phone-osint",
+  "version": "0.1.0",
+  "description": "PhoneInfoga in the cloud: international phone number OSINT. Validate a number, get its country and formats, and build Google search links. Bulk.",
+  "mcpServers": {
+    "phoneinfoga-phone-osint": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/phoneinfoga-phone-osint",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}

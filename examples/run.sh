@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run PhoneInfoga Cloud - International Phone Number OSINT | Bulk on Apify and print the dataset rows as JSON.
+# Run PhoneInfoga - Phone Number OSINT & Lookup | International, Bulk on Apify and print the dataset rows as JSON.
 # Needs an Apify API token: https://console.apify.com/settings/integrations
 #   APIFY_TOKEN=... ./run.sh [input.json]
 set -euo pipefail
