@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phoneinfoga-phone-osint": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/phoneinfoga-phone-osint"
+    }
+  }
+}

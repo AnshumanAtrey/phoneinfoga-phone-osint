@@ -1,0 +1,14 @@
+{
+  "name": "phoneinfoga-phone-osint",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "phoneinfoga-phone-osint",
+      "source": "./",
+      "description": "PhoneInfoga in the cloud: international phone number OSINT. Validate a number, get its country and formats, and build Google search links. Bulk."
+    }
+  ]
+}

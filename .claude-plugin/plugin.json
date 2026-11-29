@@ -1,0 +1,13 @@
+{
+  "name": "phoneinfoga-phone-osint",
+  "displayName": "PhoneInfoga - Phone Number OSINT & Lookup | International, Bulk",
+  "description": "PhoneInfoga in the cloud: international phone number OSINT. Validate a number, get its country and formats, and build Google search links. Bulk.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/phoneinfoga-phone-osint",
+  "repository": "https://github.com/AnshumanAtrey/phoneinfoga-phone-osint",
+  "license": "MIT"
+}
